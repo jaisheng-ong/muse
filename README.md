@@ -26,3 +26,4 @@ This repository is where I try out Muse's capabilities in practice: handing off 
 | 2026-12-01 | Installing third-party Agent Skills into Muse | Notes in `experiments/002-install-third-party-skills/` |
 | 2026-12-12 | Weekly GitHub trending digest | Notes in `experiments/003-github-trending-digest/` |
 | 2026-12-14 | last30days skill: Knowledge Graph | Notes in `experiments/004-last30days-knowledge-graph/` |
+| 2026-12-28 | 番茄大厦 (Tomato Building) Space | Notes in `experiments/005-tomato-building/` |
