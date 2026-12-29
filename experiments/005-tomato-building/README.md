@@ -9,12 +9,15 @@ back to their desks (red-phone overtime) even during meals, standby, or rest.
 Version records auto-push to this folder as new versions ship: a text
 changelog entry per version, plus a screenshot from v10 onward.
 
-## Current state (v10, 2026-12-28)
+## Current state (v11, 2026-12-28)
 
 - 10 floors + rooftop: Boss (10F), Boardroom & Skills Hub (9F), Weather
   (8F), GitHub (7F), Reminders (6F), Research (5F), Dorm (4F), Gym (3F),
   Canteen (2F), Lobby (1F)
-- Clicking a floor opens an orbitable 360° 3D room with smart wall cutaway
+- Clicking a floor opens a 3D room with three camera modes: Overview
+  (360° orbit with smart wall cutaway), 3rd-Person Follow (camera trails a
+  worker or the office cat), and 1st-Person (eye level inside the room,
+  WASD/arrow keys or tap-the-floor to move, all 4 walls visible)
 - Daily schedule: breakfast 8–9am, desks 9–11am & 1–5pm, boardroom meeting
   11am–12pm, lunch 12–1pm, dinner 6–7pm, standby around meals, dorm
   11pm–7am; real tasks override everything
@@ -24,9 +27,9 @@ changelog entry per version, plus a screenshot from v10 onward.
 - Standby workers rotate among rooftop/gym/canteen/lobby; the office cat
   roams between rooftop, lobby, canteen, and dorm
 
-![v10 building at dusk, standby hour](screenshots/v10-building.png)
+![v11 building at night, standby hour](screenshots/v11-building.png)
 
-*Screenshot note: captured 2026-12-28 at dusk during standby, cropped to the
+*Screenshot note: captured 2026-12-28 at night during standby, cropped to the
 directory + building. The capture frame ends at 4F; 3F Gym, 2F Canteen, and
 1F Lobby continue below.*
 
@@ -87,3 +90,16 @@ Standby workers no longer have fixed floors: each randomly picks among
 rooftop, gym, canteen, and lobby, rotating every ~20–30 minutes. The office
 cat roams between rooftop, lobby, canteen, and dorm, alternating walking,
 lounging, and napping. Screenshot above.
+
+### v11 — 2026-12-28 — 3D camera modes
+The 3D room camera now has three modes on every floor, replacing the old
+Overview/Inspect toggle. Overview keeps the full-room 360° orbit and zoom
+with smart wall auto-cutaway. 3rd-Person Follow puts the camera behind and
+above a worker or the office cat as they move around the room; clicking
+someone else or a "Next" button switches who it follows, and if that target
+leaves the floor the camera hands off to someone else there or falls back to
+Overview. 1st-Person stands you inside the room at eye level with all 4
+walls visible: drag to look around 360°, move with WASD/arrow keys on
+desktop, or tap a spot on the floor to glide there on mobile. Also removed
+the duplicate top-left "Whole building" back button so only one back button
+shows. Screenshot above.
