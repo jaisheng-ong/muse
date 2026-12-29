@@ -9,7 +9,7 @@ back to their desks (red-phone overtime) even during meals, standby, or rest.
 Version records auto-push to this folder as new versions ship: a text
 changelog entry per version, plus a screenshot from v10 onward.
 
-## Current state (v12, 2026-12-28)
+## Current state (v13, 2026-12-29)
 
 - 10 floors + rooftop: Boss (10F), Boardroom & Skills Hub (9F), Weather
   (8F), GitHub (7F), Reminders (6F), Research (5F), Dorm (4F), Gym (3F),
@@ -30,12 +30,16 @@ changelog entry per version, plus a screenshot from v10 onward.
 - Crew of 7 including a Front Desk Receptionist at the 1F lobby desk
   (9am–12pm & 1–5pm, skips the 11am meeting); clicking her shows a Front
   Desk Summary. Idle workers occasionally wave/chat, and pet the cat
+- Real glass entrance doors on the back wall and clearly marked elevator
+  doors on the front wall of each 3D room; streetlamps clear of the
+  building, directory board inside 1F, seating faces the right way, and
+  workers have slimmer flat-fronted torsos
 
-![v12 building at night, standby hour](screenshots/v12-building.png)
+![v13 building at night, rest hours](screenshots/v13-building.png)
 
-*Screenshot note: captured 2026-12-28 at night during standby, cropped to the
-directory + building. The capture frame ends at 4F; 3F Gym, 2F Canteen, and
-1F Lobby continue below.*
+*Screenshot note: captured 2026-12-29 at night during rest hours (crew
+asleep in the 4F dorm), cropped to the directory + building. The capture
+frame ends at 4F; 3F Gym, 2F Canteen, and 1F Lobby continue below.*
 
 ## Version changelog
 
@@ -126,3 +130,19 @@ cross paths during standby, meals, or the meeting occasionally pause, wave,
 and trade a short speech bubble, and a worker sharing a floor with the
 office cat sometimes walks over to pet it while the cat purrs back. Real
 tasks still interrupt everything immediately. Screenshot above.
+
+### v13 — 2026-12-29 — Visual fixes
+Six visual fixes spotted in review. The back-wall door is now a real
+building entrance: recessed glass double doors in a deep bronze frame, with
+see-through glass to the street, vertical pull handles, kick plates, a
+threshold, and an entry mat; the wall trim stops at the doorway instead of
+crossing in front of it, and the exterior doors got the same treatment.
+The front-wall doors on every floor are now clearly the elevator: recessed
+brushed-metal double doors with a lit floor indicator (arrow + floor
+number), an ELEVATOR sign, and call buttons — still where 1st-Person mode
+starts. Both streetlamps moved outward symmetrically so neither blocks the
+building or 2F, and the 1F directory board now sits fully inside the
+floor. Chairs and sofas face their tables, desks, or the room, and seated
+workers face the same way as their seat (the backwards sitters were fixed;
+the receptionist faces the entrance). Finally, the workers' belly is gone:
+slimmer, flat-fronted torsos with outfits unchanged. Screenshot above.
