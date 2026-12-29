@@ -9,7 +9,7 @@ back to their desks (red-phone overtime) even during meals, standby, or rest.
 Version records auto-push to this folder as new versions ship: a text
 changelog entry per version, plus a screenshot from v10 onward.
 
-## Current state (v14, 2026-12-29)
+## Current state (v15, 2026-12-29)
 
 - 10 floors + rooftop: Boss (10F), Boardroom & Skills Hub (9F), Weather
   (8F), GitHub (7F), Reminders (6F), Research (5F), Dorm (4F), Gym (3F),
@@ -35,11 +35,13 @@ changelog entry per version, plus a screenshot from v10 onward.
   building, directory board inside 1F, seating faces the right way, and
   workers have slimmer flat-fronted torsos
 - Boss Office has a playful tomato business stocks board (7F keeps its
-  trending board); lobby orange waiting chairs removed; canteen wall TV
-  shows Tomato TV with the day's cuisine/meal; gym motivation boards on
-  both side walls
+  trending board); lobby orange waiting chairs removed; gym motivation
+  boards on both side walls
+- Canteen menu board sits in the back wall's middle window bay, above the
+  serving counter; the canteen wall TV shows a drawn League of Legends
+  esports broadcast (stylized, not real footage)
 
-![v14 building at night, rest hours](screenshots/v14-building.png)
+![v15 building at night, rest hours](screenshots/v15-building.png)
 
 *Screenshot note: captured 2026-12-29 at night during rest hours (crew
 asleep in the 4F dorm, cat napping in the 2F canteen), cropped to the
@@ -162,3 +164,14 @@ the sofas stayed. The 2F canteen got a wall television beside the menu
 board showing Tomato TV with the day's cuisine and meal. The 3F gym got
 motivation boards on both side walls ("STRONG EVERY DAY" and "YOU'VE GOT
 THIS"). Screenshot above.
+
+### v15 — 2026-12-29 — Canteen menu board + esports TV
+Two 2F Canteen changes. The menu board moved off the TV wall into the
+back wall's middle window bay, so it now sits above the serving counter
+and food trays like a real canteen menu; the side windows stay, and the
+board keeps the same cuisine/meal content. The canteen TV now shows a
+drawn League of Legends esports broadcast instead of Tomato TV: a MOBA
+map with lanes, river, and jungle, blue vs red champion dots, a minimap,
+a LIVE score bar (TOMATO 14–11 RIVAL), and a lower third — stylized
+artwork, not real match footage. The exterior building view matches.
+Screenshot above.
