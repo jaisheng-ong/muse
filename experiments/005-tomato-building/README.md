@@ -9,7 +9,7 @@ back to their desks (red-phone overtime) even during meals, standby, or rest.
 Version records auto-push to this folder as new versions ship: a text
 changelog entry per version, plus a screenshot from v10 onward.
 
-## Current state (v13, 2026-12-29)
+## Current state (v14, 2026-12-29)
 
 - 10 floors + rooftop: Boss (10F), Boardroom & Skills Hub (9F), Weather
   (8F), GitHub (7F), Reminders (6F), Research (5F), Dorm (4F), Gym (3F),
@@ -34,12 +34,17 @@ changelog entry per version, plus a screenshot from v10 onward.
   doors on the front wall of each 3D room; streetlamps clear of the
   building, directory board inside 1F, seating faces the right way, and
   workers have slimmer flat-fronted torsos
+- Boss Office has a playful tomato business stocks board (7F keeps its
+  trending board); lobby orange waiting chairs removed; canteen wall TV
+  shows Tomato TV with the day's cuisine/meal; gym motivation boards on
+  both side walls
 
-![v13 building at night, rest hours](screenshots/v13-building.png)
+![v14 building at night, rest hours](screenshots/v14-building.png)
 
 *Screenshot note: captured 2026-12-29 at night during rest hours (crew
-asleep in the 4F dorm), cropped to the directory + building. The capture
-frame ends at 4F; 3F Gym, 2F Canteen, and 1F Lobby continue below.*
+asleep in the 4F dorm, cat napping in the 2F canteen), cropped to the
+directory + building. The capture frame ends at 4F; 3F Gym, 2F Canteen,
+and 1F Lobby continue below.*
 
 ## Version changelog
 
@@ -146,3 +151,14 @@ floor. Chairs and sofas face their tables, desks, or the room, and seated
 workers face the same way as their seat (the backwards sitters were fixed;
 the receptionist faces the entrance). Finally, the workers' belly is gone:
 slimmer, flat-fronted torsos with outfits unchanged. Screenshot above.
+
+### v14 — 2026-12-29 — Tomato stocks, lobby, TV, gym boards
+Four room changes. The Boss Office "</> trending" board was replaced with
+a playful tomato business stocks board — a TOMATO ticker with a price
+chart and sauce/ketchup/harvest lines, just for fun and not real market
+data; the 7F GitHub floor keeps its trending board. In the 1F lobby the
+orange waiting chairs were removed, while the blue front-desk chair and
+the sofas stayed. The 2F canteen got a wall television beside the menu
+board showing Tomato TV with the day's cuisine and meal. The 3F gym got
+motivation boards on both side walls ("STRONG EVERY DAY" and "YOU'VE GOT
+THIS"). Screenshot above.
