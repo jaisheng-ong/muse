@@ -9,7 +9,7 @@ back to their desks (red-phone overtime) even during meals, standby, or rest.
 Version records auto-push to this folder as new versions ship: a text
 changelog entry per version, plus a screenshot from v10 onward.
 
-## Current state (v11, 2026-12-28)
+## Current state (v12, 2026-12-28)
 
 - 10 floors + rooftop: Boss (10F), Boardroom & Skills Hub (9F), Weather
   (8F), GitHub (7F), Reminders (6F), Research (5F), Dorm (4F), Gym (3F),
@@ -22,12 +22,16 @@ changelog entry per version, plus a screenshot from v10 onward.
   11am–12pm, lunch 12–1pm, dinner 6–7pm, standby around meals, dorm
   11pm–7am; real tasks override everything
 - Canteen serves one cuisine per day from a 15-cuisine no-repeat cycle, with
-  labeled dishes visible in the serving trays
+  labeled dishes visible in the serving trays; breakfast has its own dish
+  set per cuisine, separate from lunch/dinner
 - 9F Skills server racks open a panel of the real installed skills
 - Standby workers rotate among rooftop/gym/canteen/lobby; the office cat
   roams between rooftop, lobby, canteen, and dorm
+- Crew of 7 including a Front Desk Receptionist at the 1F lobby desk
+  (9am–12pm & 1–5pm, skips the 11am meeting); clicking her shows a Front
+  Desk Summary. Idle workers occasionally wave/chat, and pet the cat
 
-![v11 building at night, standby hour](screenshots/v11-building.png)
+![v12 building at night, standby hour](screenshots/v12-building.png)
 
 *Screenshot note: captured 2026-12-28 at night during standby, cropped to the
 directory + building. The capture frame ends at 4F; 3F Gym, 2F Canteen, and
@@ -103,3 +107,22 @@ walls visible: drag to look around 360°, move with WASD/arrow keys on
 desktop, or tap a spot on the floor to glide there on mobile. Also removed
 the duplicate top-left "Whole building" back button so only one back button
 shows. Screenshot above.
+
+### v12 — 2026-12-28 — Life & Lobby
+Four "Life & Lobby" improvements. The 1F reception desk moved back to face
+the entrance doors, leaving the doorway clear. A Front Desk Receptionist
+joined the crew (6 → 7) with her own look — navy blazer, scarf, gold badge,
+headset — and a role-only nameplate. She staffs the lobby desk 9am–12pm and
+1–5pm, skipping the 11am boardroom meeting so the front desk stays covered,
+and joins everyone else for meals, standby rotation, and dorm rest.
+Clicking her opens a Front Desk Summary: duty status, today's canteen
+cuisine and meal dishes, the next scheduled job, and whether anyone is on
+overtime. She takes no task assignments — those still go through Boss Muse.
+Canteen menus became meal-specific: each of the 15 cuisines now has a
+breakfast set separate from its lunch/dinner set, shown in the serving
+trays, menu board, menu panel, and dining plates, with the next meal's set
+shown outside meal hours. Workers also came alive a little: idle crew who
+cross paths during standby, meals, or the meeting occasionally pause, wave,
+and trade a short speech bubble, and a worker sharing a floor with the
+office cat sometimes walks over to pet it while the cat purrs back. Real
+tasks still interrupt everything immediately. Screenshot above.
